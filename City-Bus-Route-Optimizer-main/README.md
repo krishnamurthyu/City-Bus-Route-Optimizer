@@ -1,7 +1,7 @@
 # City Bus Route Optimiser (DSA II)
 
-**Live Demo (GitHub Pages):** https://kumarbidari.github.io/City-Bus-Route-Optimizer/  
-**GitHub Repository:** https://github.com/kumarbidari/City-Bus-Route-Optimizer
+**Live Demo (GitHub Pages):** https://krishnamurthyu.github.io/City-Bus-Route-Optimizer/  
+**GitHub Repository:** https://github.com/krishnamurthyu/City-Bus-Route-Optimizer
 
 A complete BTech Computer Science (Data Structures and Algorithms II) web application that models the **Bengaluru BMTC** bus network as an undirected weighted graph using an **Adjacency List** and compares two from-scratch pathfinding algorithms:
 
@@ -79,7 +79,7 @@ The included `data/bmtc_network.json` dataset (loaded by `bus_data.py`) was extr
 - **Coverage:** Curated **25-route core Bengaluru BMTC trunk network** (`390` unique stops, `471` consecutive stop connections) out of `5,005` routes / `10,171` stops in the full feed so interactive SVG/Map visualisations and dropdowns remain responsive.
 - **Distances:** Derived directly from GTFS `stop_times.txt` `shape_dist_traveled` (cumulative shape metres converted to km).
 - **Consolidation:** Multiple platform `stop_id`s sharing the exact same canonical BMTC stop name (e.g., `Kempegowda Bus Station(Majestic/KBS)`) are merged into a single transfer vertex.
-- **Note:** As documented in `Vonter/bmtc-gtfs`, the upstream Namma BMTC 2.0 feed is unofficial and schedules/timetables may vary from live street operations.
+- **Note:** As documented in `Vonter/bmtc-gtfs`, the upstream Namma BMTC 2.0 feed is unofficial and schedules/timetables may vary from live street in  operations.
 
 ## Team & Contributors
 
